@@ -1,24 +1,21 @@
 # KISS
 
-A consolidated workspace for the archived upstream KISS Linux sources by Dylan Araps.
+A single-repository snapshot of Dylan Araps' public KISS Linux source trees.
 
-The source snapshot is being assembled under `upstream/`. Original files are kept separate from any future Duvalence changes.
-
-## Upstream layout
+All five upstream Git trees are copied under `upstream/`, without rewriting their source files:
 
 - `upstream/kiss/` — KISS package manager.
-- `upstream/repo/` — package repositories.
+- `upstream/repo/` — package build recipes and package repositories.
 - `upstream/init/` — init framework.
-- `upstream/website/` — original site and documentation.
+- `upstream/website/` — original website and documentation.
 - `upstream/dylan-kiss/` — Dylan Araps' personal KISS package repository.
 
-## Provenance
+## Snapshot status
 
-The package-manager snapshot currently present in `upstream/kiss/` is copied from
-`https://github.com/kisslinux/kiss`, branch `master`, commit
-`6b41497cc3dda673e5f92f669305bbe391c21f5f` (2024-04-26).
+<text>2026-12-27</text>: complete for the five listed default-branch source trees. The transfer was checked against upstream Git tree metadata: all 1,191 file blobs match their upstream SHA and file mode; 13 symbolic links and 179 executable-file modes are preserved.
 
-The upstream MIT license and copyright notices are retained unchanged.
-This repository does not claim authorship of Dylan Araps' original work.
+No upstream Git history or tags were copied. The original LICENSE files and copyright notices remain in place. This repository does not claim authorship of Dylan Araps' original work.
 
-See `UPSTREAM-MANIFEST.md` for source revisions and import status.
+The upstream repositories are historical archived snapshots, not the current KISS Community development branch. Binary GitHub Release assets are separate from Git trees and are indexed, but not embedded in this repository; see `UPSTREAM-RELEASE-ASSETS.md`.
+
+See `UPSTREAM-MANIFEST.md` for commit-level provenance and verification details.
